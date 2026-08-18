@@ -1,31 +1,58 @@
+
+```gitignore
+# ==============================
+# Java
+# ==============================
+
+*.class
+*.log
+
+# ==============================
+# Build
+# ==============================
+
+target/
+out/
+build/
+dist/
+
+# ==============================
 # IntelliJ IDEA
+# ==============================
+
 .idea/
 *.iml
+*.iws
+*.ipr
 
+# ==============================
 # Eclipse
+# ==============================
+
 .classpath
 .project
 .settings/
 
+# ==============================
 # NetBeans
+# ==============================
+
 /nbproject/private/
+/nbproject/Makefile-*
 /nbbuild/
 /dist/
 /nbdist/
-.nb-gradle/
+/.nb-gradle/
 
-# VS Code
+# ==============================
+# Visual Studio Code
+# ==============================
+
 .vscode/
 
-# Java
-*.class
-*.log
-
-# Build
-target/
-out/
-build/
-
+# ==============================
 # OS
+# ==============================
+
 .DS_Store
 Thumbs.db
